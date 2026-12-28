@@ -1,10 +1,10 @@
-# AWS Solutions Architect Associate (SAA) — Hands-on Labs (Documentation)
+<p align="center"><img src="./.github/assets/header.svg" width="100%" alt="AWS SAA labs. Architectures from the Solutions Architect Associate syllabus, each one built as its own Terraform lab."/></p>
 
 This repository contains a set of hands-on AWS labs implemented with Terraform. Each top-level folder is a focused lab demonstrating an AWS architecture pattern (networking, compute, serverless, monitoring, etc.). This README documents each folder, the design artifacts included, key Terraform entry files, and short usage notes. No future tasks or TODOs are listed — this file is documentation-only.
 
 ---
 
-## Top-level folders (summary table)
+## <img src="./.github/assets/icon-structure.svg" width="30" align="top" alt=""/> Top-level folders (summary table)
 
 | Folder | Purpose / Design | Key files | Design image(s) |
 |---|---:|---|---|
@@ -24,7 +24,7 @@ This repository contains a set of hands-on AWS labs implemented with Terraform. 
 
 ---
 
-## Per-folder documentation (detailed)
+## <img src="./.github/assets/icon-structure.svg" width="30" align="top" alt=""/> Per-folder documentation (detailed)
 
 Below are brief notes and the important files to inspect in each folder. For Terraform-based labs, the usual entry points are `main.tf`, `variables.tf`, `outputs.tf` and optional `terraform.tfvars`.
 
@@ -108,7 +108,7 @@ Below are brief notes and the important files to inspect in each folder. For Ter
 
 ---
 
-## Standard usage pattern (per lab)
+## <img src="./.github/assets/icon-usage.svg" width="30" align="top" alt=""/> Standard usage pattern (per lab)
 Most labs follow this common workflow. Replace paths and variables per lab README.
 
 1. Inspect the lab folder and read its README and `variables.tf` to learn required inputs and provider constraints.
@@ -137,7 +137,7 @@ Notes:
 
 ---
 
-## Provider and Terraform notes (global)
+## <img src="./.github/assets/icon-terraform.svg" width="30" align="top" alt=""/> Provider and Terraform notes (global)
 - Provider versions vary across labs:
   - AWS Highly Available Network Lab uses hashicorp/aws ~> 6.0.
   - AWS_ECS_Fargate main.tf lists hashicorp/aws ~> 5.0 and requires Terraform >= 1.5.0.
@@ -146,7 +146,7 @@ Notes:
 
 ---
 
-## Cost, security, and cleanup guidance
+## <img src="./.github/assets/icon-security.svg" width="30" align="top" alt=""/> Cost, security, and cleanup guidance
 - Cost-sensitive resources created by these labs: ALB, Fargate tasks, NAT Gateways, EC2 instances, RDS (if added), and data transfer.
 - Clean up with `terraform destroy` or remove resources via AWS Console.
 - Security:
@@ -156,12 +156,12 @@ Notes:
 
 ---
 
-## Where to find designs and diagrams
+## <img src="./.github/assets/icon-docs.svg" width="30" align="top" alt=""/> Where to find designs and diagrams
 Design artifacts and diagrams are included inside each lab folder (PNG files referenced in the table above). Open the folder to view the architecture diagrams that accompany the Terraform code and README descriptions.
 
 ---
 
-## Author
+## <img src="./.github/assets/icon-people.svg" width="30" align="top" alt=""/> Author
 Yousef Ahmed Maher — Cloud & DevOps Engineer  
 GitHub: https://github.com/Yousefa7medmaher
 
